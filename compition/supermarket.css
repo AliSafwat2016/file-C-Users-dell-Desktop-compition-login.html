@@ -1,0 +1,28 @@
+body{
+	margin: 0px;
+	padding: 0px;
+	font-family: arail;
+	background-color: aqua;
+}
+
+
+div.hone{
+margin: 40px;
+text-align: center;
+}
+
+
+a{
+	font-size: 25px;
+	margin: 20px;
+}
+
+
+div.imge{
+	margin: 70px;
+}
+
+
+div.all{
+	display: flex;
+}

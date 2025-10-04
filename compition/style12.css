@@ -1,0 +1,102 @@
+body{
+	padding: 0px;
+	margin: 0px;
+	font-family: arial;
+	
+}
+
+
+div.options{
+	background-color: blue;
+	color: white;
+	padding: 5px;
+}
+
+
+h2{
+	text-align: center;
+}
+
+
+div.form a{
+	border: 1px solid aqua;
+	padding: 15px;
+	font-size: 20px;
+	border-radius: 5px;
+	text-align: center;
+	width: 185px;
+	display: block;
+	margin: 15px;
+	background-color: aqua;
+	color: darkslateblue;
+}
+
+
+div.form p{
+	text-align: center;
+	margin: 20px;
+}
+
+
+div.joinform{
+	display: flex;
+	justify-content: center;
+	margin: auto;
+	width: 60%;
+	border: 1px solid black;
+	border-radius: 10px;
+}
+
+
+div.joinform .image{
+	width: 35%;
+	border-bottom-left-radius: 10px;
+	border-top-left-radius: 10px;
+}
+
+
+div.joinform form{
+	width: 65%;
+}
+
+
+div.joinform .image{
+	background-image: url("OIP.jfif");
+	background-size: cover;
+	background-position: top;
+	height: 350px;
+	padding: 15px;
+	margin: 15px;
+}
+
+
+div.form{
+	display: flex;
+	flex-direction: column;
+	margin:auto;
+}
+
+
+div.form input, form button{
+	border: 1px solid aqua;
+	padding: 15px;
+	font-size: 15px;
+	border-radius: 5px;
+	display: block;
+	margin: 15px;
+	background-color: aqua;
+	color: white;
+}
+
+
+div.login{
+	text-align: center;
+}
+
+
+div.Footer{
+	text-align: center;
+	color: white;
+	background-color: aqua;
+	padding: 20px;
+}

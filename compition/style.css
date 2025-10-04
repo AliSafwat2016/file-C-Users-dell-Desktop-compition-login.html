@@ -1,0 +1,43 @@
+body{
+	margin: 0px;
+	padding: 0px;
+	font-family: arail;
+	background-color: aqua;
+}
+
+
+div.details{
+	text-align: center;
+	margin: 65px;
+	
+}
+<div class="all">
+	<div class="imge">
+	
+		<h2>APPLE</h2>
+		<br>
+		<h3>Price = 20 kd</h3>
+		<H4>AMOUNT 34</H4>
+	<img src="apples.webp" width="200px">
+	
+		<h2>BANANANS</h2>
+		<h3>PRICE = 25kd</h3>
+		<H4>AMOUNT 17</H4>
+			<img src="bananans.webp" width="200px">
+		
+	</div>
+		
+	<div class="hello">
+	
+		<h2>ORANGE</h2>
+		<h3>PRICE = 24kd</h3>
+		<H4>AMOUNT 21</H4>
+			<img src="orange.webp" width="200px">
+		
+		<h2>STRAWBERRY</h2>
+		<h3>PRICE = `21kd</h3>
+		<H4>AMOUNT 23</H4>
+			<img src="strawberry.jpg" width="200px">
+	</div>
+	</div>
+	
